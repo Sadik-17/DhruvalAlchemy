@@ -35,7 +35,16 @@ export default function Home() {
           <h2 className="text-3xl md:text-4xl font-bold mb-4 md:mb-6">About the Artist</h2>
 
           <AnimatedText
-            text="I am a dance artist and teacher specializing in Kalaripayattu and Indian Contemporary Dance, with foundational training in Bharatanatyam. Under the guidance of D. Padmakumar and Guru Smt. Maheshwari Nagarajan (NKK), My practice explores the connection between traditional martial arts and contemporary movement expression. I aim to continue learning and contributing to professional dance environments that explore the connection between traditional forms and contemporary movement. My goal is to grow as both an artist and educator while adding value to the company's creative vision and productions."
+            text="I am, a dance artist and teacher specializing in
+Kalaripayattu and Indian Contemporary Dance, with a foundation training in
+Bharatanatyam (basic level). My artistic journey has been shaped
+under the guidance of Respected D. Padmakumar, Guru Smt.
+Maheshwari Nagarajan (NKK), and Rahul Chakrabarty, whose
+mentorship has greatly influenced my approach to movement and
+performance. My practice explores the connection between traditional martial arts and contemporary movement expression. I aim to continue learning and contributing to
+professional dance environments that explore the connection
+between traditional forms and contemporary movement. My goal is
+to grow as both an artist and educator while adding value to the company's creative vision and productions."
             highlights={[
               "Kalaripayattu",
               "Contemporary",
@@ -43,6 +52,8 @@ export default function Home() {
               "dance",
               "D",
               "Padmakumar",
+              "Rahul",
+              "Chakrabarty",
               "Guru",
               "Smt",
               "Maheshwari",
