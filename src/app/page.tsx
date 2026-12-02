@@ -24,7 +24,7 @@ export default function Home() {
 
         <div className="relative w-full aspect-square md:h-[500px] overflow-hidden rounded-2xl shadow-2xl shadow-orange-500/20">
           <img
-            src="IMG_9989.PNG"
+            src="IMG_2128.PNG"
             alt="Dhruval Solanki"
             loading="lazy"
             className="w-full h-full object-cover transition-all duration-700 hover:scale-110"
