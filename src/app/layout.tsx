@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   description: "Portfolio of Dhruval Solanki, a dance artist and teacher specializing in Kalaripayattu and Indian Contemporary Dance. Explore enchanting performances, major productions, and professional engagements.",
   keywords: ["Dhruval Solanki", "Movement Artist", "Choreographer", "Kalaripayattu", "Contemporary Dance", "Bharatanatyam", "Dance Teacher", "India"],
   authors: [{ name: "Dhruval Solanki" }],
+  icons: {
+    icon: "/favicon.jpeg",
+  },
   openGraph: {
     title: "Dhruval Solanki | Movement Artist",
     images: "/IMG_0135.PNG",
